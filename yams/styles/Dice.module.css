@@ -1,0 +1,10 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.diceImg {
+    width: 5rem;
+    height: 5rem;
+}
